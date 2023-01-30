@@ -1,1 +1,6 @@
-### [회의록](https://github.com/dev-debris/resume/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+<details>
+<summary>회의록</summary>
+
+- [2023-01-18](https://github.com/dev-debris/resume/wiki/2023-01-18)
+- [2023-01-30](https://github.com/dev-debris/resume/wiki/2023-01-30)
+</details>
